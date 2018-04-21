@@ -1,3 +1,3 @@
 Welcome to the BenchmarksPythonJuliaAndCo wiki!
 
-I will put there remarks, results and possibly some tricks about these bechmarks.
+I will put here remarks, results and possibly some tricks about these benchmarks.
