@@ -1,0 +1,17 @@
+### (a.k.a. my machine) ###
+
+* processor: Intel(R) Core(TM) i5-4670 CPU @ 3.40GHz, 4 cores.
+* RAM: 8gb.
+* Bandwidth:
+
+   the "stream" benchmark https://www.cs.virginia.edu/stream/ref.html
+   (STREAM_ARRAY_SIZE	10000000) gives:
+
+
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           19925.4     0.008086     0.008030     0.008217
+Scale:          12579.7     0.012742     0.012719     0.012773
+Add:            14374.7     0.016758     0.016696     0.016943
+Triad:          14098.5     0.017099     0.017023     0.017266
+-------------------------------------------------------------
