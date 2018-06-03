@@ -2,6 +2,8 @@
 
 The results obtained on the reference machine:
 
-*  Ju         :  4.938
-*  Numba      :  14.38
-*  Py         :  341.3
+*  Ju         :  1.095
+*  PyVec      :  2.620
+*  Numba      :  14.24
+*  Py         :  338.6
+
