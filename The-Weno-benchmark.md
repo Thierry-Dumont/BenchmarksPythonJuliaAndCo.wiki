@@ -10,5 +10,6 @@ Computing time / Computing time in C++:
 *  Py         :  338.6
 
 We see that:
-1- only Julia competes with C++, but optimization was not so straightforward (see the Julia page on this wiki).
-2- for Python, the PyVec/ version is quite fast, but is it quite far from the _naive_ implementation of Py/
+
+1. only Julia competes with C++, but optimization was not so straightforward (see the Julia page on this wiki).
+2. for Python, the PyVec/ version is quite fast, but is it quite far from the _naive_ implementation of Py/
