@@ -3,7 +3,7 @@ One must first read [this](https://docs.julialang.org/en/stable/manual/performan
 
 In all the benchmarks, the main problem was with memory allocation. If the program allocates large chunks of memory, performance, as it is easy to understand, will be bad.
 
-* One must first *_type_ all what can be typed*, at least where we spend some computing time. Let us look for example at the module **Rando.jl** in **FeStiff**. If we replace:
+* One must first **_type_ all what can be typed**, at least where we spend some computing time. Let us look for example at the module **Rando.jl** in **FeStiff**. If we replace:
 ```
   seed::Int64
   a::Int64
