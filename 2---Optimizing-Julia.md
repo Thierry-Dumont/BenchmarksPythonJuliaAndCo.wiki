@@ -3,7 +3,7 @@ On must first read [this](https://docs.julialang.org/en/stable/manual/performanc
 
 In all the benchmarks, the main problem was with memory allocation. If the program allocates large chunks of memory, performance, as it is easy to image, will be bad.
 
-* On must first _type_ all what can be typed, at least wher we spend computing time. Let us look for example at the module **Rando.jl** in **FeStiff**. Replace:
+* On must first _type_ all what can be typed, at least where we spend computing time. Let us look for example at the module **Rando.jl** in **FeStiff**. Replace:
 ```
   seed::Int64
   a::Int64
@@ -18,7 +18,7 @@ by
 ```
 the computing time, for the generation of triangles is now  2.622462655 seconds (on my computer), but is was only
 0.091999968 seconds when the variable where typed.
-Now, launch the untyped version with *./scriptm* and have a look at Rando.jl.mem:
+Now, launch the untyped version with *./script-m* and have a look at Rando.jl.mem:
 ```
        - function fv!(R::RandoData,vmax=1.)
 576000240     R.seed= (R.a * R.seed + R.c) % R.m
