@@ -32,7 +32,7 @@ Thus, a lot of memory is allocated; return to the original "typed" version, and 
 
 Have a look at MicroBenchmarks/Ju: all the benchmarks are coded with different programming styles: _vector_ styles (like what we would do with Python/Scipy/Numpy) and a naïve loop unrolling style. **The unrolled loop style is always the best**. Do not forget that arrays are stored `fortran like` (look at MicroBenchmarks/Ju/main_lapl_2.jl), and do not forget the @simd macro.
 
-* Improving Weno/Ju:
+* **Improving Weno/Ju:**
 
 
 ---to be continued---
