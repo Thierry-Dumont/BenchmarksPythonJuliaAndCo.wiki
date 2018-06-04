@@ -12,7 +12,7 @@ Computing time / Computing time in C++:
 We see that:
 
 1. Only Julia competes with C++, but optimization was not so straightforward (see the Julia page on this wiki).
-2. For Python, the PyVec/ version is quite fast, but is it quite far from the _naive_ implementation of Py/
+2. For Python, the PyVec/ version is quite fast, but the coding style is quite far from the _naive_ implementation of Py/
 
 Pythran is not here! Actually implementing Weno needs to compose functions:
 
