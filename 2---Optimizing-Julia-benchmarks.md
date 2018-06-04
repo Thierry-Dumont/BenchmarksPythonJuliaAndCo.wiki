@@ -33,6 +33,20 @@ Thus, a lot of memory is allocated; return to the original "typed" version, and 
 Have a look at MicroBenchmarks/Ju: all the benchmarks are coded with different programming styles: _vector_ styles (like what we would do with Python/Scipy/Numpy) and a naïve loop unrolling style. **The unrolled loop style is always the best**. Do not forget that arrays are stored `fortran like` (look at MicroBenchmarks/Ju/main_lapl_2.jl), and do not forget the @simd macro.
 
 * **Improving Weno/Ju:**
+Look at Weno/Weno.jl. You will see commented lines of instructions: these instructions give a result slower than what we kept (generally because of a memory allocation). For example:
+```
+W.InC[3:2+size]=In[:]
+```
+or
+```
+W.InC[3:2+size]=copy(In[:])
+```
+are slower than the loop:
+```
+@simd for i=1:size
+   W.InC[2+i]=In[i]
+```
+
 
 
 ---to be continued---
