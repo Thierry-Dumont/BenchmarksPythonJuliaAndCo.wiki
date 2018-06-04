@@ -28,5 +28,9 @@ Now, launch the untyped version with *./script-m* and have a look at Rando.jl.me
 ```
 Thus, a lot of memory is allocated; return to the original "typed" version, and launch again *./script-m*: you can verify that *no* *memory* is allocated in the function when the variables are typed!
 
-* Forget what you learned with Python/Numpy:
+* **Forget** what you learned with Python/Numpy:
+
+Have a look at MicroBenchmarks/Ju: all the benchmarks are coded with different programming styles: _vector_ styles (like what we would do wit Python/Scipy/Numpy) and a naïve loop unrolling. **The unrolled loop style is always the best**. Do not forget that arrays are stored `fortran like` (look at MicroBenchmarks/Ju/main_lapl_2.jl), and do not forget the @simd macro.
+
+
 ---to be continued---
