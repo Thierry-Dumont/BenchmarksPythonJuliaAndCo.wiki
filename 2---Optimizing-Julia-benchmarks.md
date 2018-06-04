@@ -47,6 +47,6 @@ are slower than the loop:
    W.InC[2+i]=In[i]
 ```
 
-
+Even the call to _ddot_(lines 64 to 64) are slower (and allocate memory) than the naïve implementation (lines 70-80).
 
 ---to be continued---
