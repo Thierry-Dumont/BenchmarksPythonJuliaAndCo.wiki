@@ -18,7 +18,7 @@ by
     m
 ```
 the computing time, for the generation of triangles is now  2.622462655 seconds (on my computer), but is was only
-0.091999968 seconds when the variable where typed.
+0.091999968 seconds when the variables where typed.
 Now, launch the untyped version with *./script-m* and have a look at Rando.jl.mem:
 ```
        - function fv!(R::RandoData,vmax=1.)
