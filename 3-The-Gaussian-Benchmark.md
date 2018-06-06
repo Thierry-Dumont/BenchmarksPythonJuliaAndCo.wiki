@@ -10,4 +10,4 @@ This page is under construction.
 
 
 
-![Without libs](https://github.com/Thierry-Dumont/BenchmarksPythonJuliaAndCo/blob/master/Gaussian/Results/Benchmarks/kepler-nolibs.pdf)
+![Without libs](https://github.com/Thierry-Dumont/BenchmarksPythonJuliaAndCo/blob/master/Gaussian/Results/Benchmarks/kepler-nolibs.png)
