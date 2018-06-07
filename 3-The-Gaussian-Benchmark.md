@@ -13,6 +13,6 @@ This page is under construction.
 
 Comments: 
 
-1- OpenBlas whas used multithreaded. So the results for C++Lib/ are largelly improved by the parallel computation on 4 cores on the _reference machine_.
+1- OpenBlas whas used multithreaded. So the results for C++Lib/ are largelly improved by the parallel computation on 4 cores on the _reference machine_. The same is true for JuLib/ and PyScipy/. Note that the improvement for PyScipy/
 
 --- to be continued ---
