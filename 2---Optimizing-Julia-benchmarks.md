@@ -49,4 +49,5 @@ are slower than the loop:
 
 Even the call to _ddot_(lines 64 to 64) are slower (and allocate memory) than the naïve implementation (lines 70-80).
 
+## Small mistake, strange and important side effect!
 ---to be continued---
