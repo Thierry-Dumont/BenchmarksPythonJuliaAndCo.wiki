@@ -14,3 +14,11 @@ Numba|1.896        | 2.758        | 1.158
 ------------------ |-----------|----------|---------------- 
 Ju|1.408        | 0.893        | 0.816        
 ------------------ |-----------|----------|---------------- 
+
+### Some comments: ###
+
+* C++ with pointers shows good performances!
+
+*  Pythran shows very good performances.
+
+* Julia  : good performances, but not so good for the simplest case (f). Why ?
