@@ -1,9 +1,9 @@
-Here are the results on __reference machine__.
+Here are the results on __reference machine__. As explained, we compare to the computing time obtained with C++-Functor.
 
   Type      |     f     |    g     |    implicit    
 ------------------ |-----------|----------|---------------- 
 C++-lambda|1.012        | 1.007        |  none 
------------------- |-----------|----------|---------------- 
+
 C++-Pointer|0.988        | 1.004        | 0.996        
 ------------------ |-----------|----------|---------------- 
 Py|16.21        | 19.43        | 9.359        
