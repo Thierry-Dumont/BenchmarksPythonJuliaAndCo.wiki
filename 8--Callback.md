@@ -12,7 +12,7 @@ Ju|1.408        | 0.893        | 0.816
 
 ### Some comments: ###
 
-* C++ with pointers shows good performances!
+* C++ with pointers shows good performances! A bit surprising...
 
 *  Pythran shows very good performances.
 
