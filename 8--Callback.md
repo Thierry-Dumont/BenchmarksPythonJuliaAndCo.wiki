@@ -1,4 +1,4 @@
-Here are the results on "my machine".
+Here are the results on __reference machine__.
 
   Type      |     f     |    g     |    implicit    
 ------------------ |-----------|----------|---------------- 
