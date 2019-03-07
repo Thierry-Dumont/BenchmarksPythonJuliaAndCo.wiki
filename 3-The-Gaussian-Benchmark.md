@@ -9,7 +9,7 @@ This page is under construction.
 * Results on the _reference_ machine, **using libraries**:
 
 
-![With libs](https://github.com/Thierry-Dumont/BenchmarksPythonJuliaAndCo/blob/master/Gaussian/Results/Benchmarks/kepler.png)
+![With libs](https://github.com/Thierry-Dumont/BenchmarksPythonJuliaAndCo/blob/master/Gaussian/Results/Benchmarks/kepler-only-libs.png)
 
 Comments: 
 
