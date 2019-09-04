@@ -1,4 +1,4 @@
-Here are the results on __reference machine__. As explained, we compare to the computing time obtained with C++-Functor.
+Here are the results on __reference machine__. As explained, we compare with the computing time obtained with C++-Functor.
 
   Type      |     f     |    g     |    implicit    
 ------------------ |-----------|----------|---------------- 
